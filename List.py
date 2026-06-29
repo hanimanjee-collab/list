@@ -1,0 +1,16 @@
+fruits=["apple","bannana","mango","watermelon","orange"]
+print(fruits[2])
+fruits.append("leechee")
+print(fruits)
+fruits.remove("leechee")
+print(fruits)
+fruits.pop(4)
+print(fruits)
+fruits.append("orange")
+print(fruits)
+fruits.sort
+print(fruits)
+fruits.append("strawberry")
+print(fruits)
+fruits.reverse()
+print(fruits)
